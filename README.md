@@ -1,5 +1,5 @@
 # Zabbix Server 8.0 LTS – Debian 13
-(Images/zvire.png)
+![popis obrazku](Images/zvire.png)
 
 ## Popis projektu
 V rámci projektu jsem vytvořila virtuální server Debian 13 pomocí Vagrantu a VirtualBoxu. Automaticky jsem nainstalovala Zabbix Server 8.0 LTS, MariaDB, Apache, PHP a Zabbix Agent 2.
